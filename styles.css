@@ -316,8 +316,8 @@ section {
 }
 
 .project-img {
-  width: 100%;
-  aspect-ratio: 9/16;
+  /*width: 100%;*/
+  aspect-ratio: 16/9;
   object-fit: cover;
 }
 
