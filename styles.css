@@ -309,7 +309,9 @@ section {
   text-align: left;
 }
 #education {
+  padding: 2rem;
   margin-bottom: 60px;
+  animation: fade-in 500ms linear forwards;
 }
 /* Portfolio container */
 
@@ -612,6 +614,10 @@ footer {
   }
   .footer-content,
   .footer-content > a {
+    font-size: 16px;
+  }
+  .course-name,
+  .course-institution {
     font-size: 16px;
   }
 }
