@@ -302,6 +302,7 @@ section {
   text-align: right;
 
   border-right: 1px solid var(--secondary-color);
+  font-weight: 600;
 }
 
 .course-institution {
