@@ -308,7 +308,9 @@ section {
   justify-content: flex-start;
   text-align: left;
 }
-
+#education {
+  margin-bottom: 60px;
+}
 /* Portfolio container */
 
 #portfolio {
